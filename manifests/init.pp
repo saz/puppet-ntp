@@ -197,6 +197,11 @@ class ntp (
     }
   }
 
+  $service_notify = $ensure ? {
+    'present' => Service[$service_name],
+    default   => undef,
+  }
+
   package { $package:
     ensure => $package_ensure,
   }
@@ -207,7 +212,7 @@ class ntp (
     group   => 0,
     mode    => '0644',
     content => template('ntp/ntp.conf.erb'),
-    notify  => Service[$service_name],
+    notify  => $service_notify,
     require => Package[$package],
   }
 
@@ -218,7 +223,7 @@ class ntp (
       group   => 0,
       mode    => '0644',
       content => template("${module_name}/${defaults_file_tpl}"),
-      notify  => Service[$service_name],
+      notify  => $service_notify,
       require => Package[$package],
     }
   }
