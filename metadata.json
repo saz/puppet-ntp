@@ -1,4 +1,10 @@
 {
+  "dependencies": [
+    {
+      "name": "puppetlabs/stdlib",
+      "version_requirement": ">= 4.25.1 < 10.0.0"
+    }
+  ],
   "operatingsystem_support": [
     {
       "operatingsystem": "RedHat"
@@ -53,6 +59,5 @@
   "license": "Apache-2.0",
   "source": "https://github.com/saz/puppet-ntp.git",
   "project_page": "https://github.com/saz/puppet-ntp",
-  "issues_url": "https://github.com/saz/puppet-ntp/issues",
-  "dependencies": []
+  "issues_url": "https://github.com/saz/puppet-ntp/issues"
 }
