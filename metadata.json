@@ -62,7 +62,7 @@
     }
   ],
   "name": "saz-ntp",
-  "version": "5.0.0",
+  "version": "5.1.0",
   "author": "saz",
   "summary": "Manage NTP via puppet",
   "license": "Apache-2.0",
