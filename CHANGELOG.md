@@ -4,6 +4,16 @@ All notable changes to this project will be documented in this file.
 Each new release typically also includes the latest modulesync defaults.
 These should not affect the functionality of the module.
 
+## [v5.1.0](https://github.com/saz/puppet-ntp/tree/v5.1.0) (2026-12-15)
+
+[Full Changelog](https://github.com/saz/puppet-ntp/compare/v5.0.0...v5.1.0)
+
+**Implemented enhancements:**
+
+- Add supported operating system releases [\#52](https://github.com/saz/puppet-ntp/pull/52) ([saz](https://github.com/saz))
+- Add acceptance tests [\#51](https://github.com/saz/puppet-ntp/pull/51) ([saz](https://github.com/saz))
+- add support for openvox 9 [\#50](https://github.com/saz/puppet-ntp/pull/50) ([saz](https://github.com/saz))
+
 ## [v5.0.0](https://github.com/saz/puppet-ntp/tree/v5.0.0) (2025-08-08)
 
 [Full Changelog](https://github.com/saz/puppet-ntp/compare/v4.0.0...v5.0.0)
